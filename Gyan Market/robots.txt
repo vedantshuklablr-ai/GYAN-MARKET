@@ -1,0 +1,3 @@
+User-agent: *
+Allow: /
+Sitemap: https://gyanmarket.example/sitemap.xml
